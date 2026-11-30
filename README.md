@@ -457,3 +457,7 @@ source install/setup.bash
 ## Mission Statement
 
 Build a modular, reusable, scalable, and testable ROS 2 autonomy workspace for perception, tracking, target locking, navigation, collision avoidance, mission planning, safety monitoring, simulation, and validation across multiple drone platforms.
+
+## License
+
+DSIMETRIC's own code in this repository is licensed under the [Apache License 2.0](LICENSE). Third-party software, external integrations, datasets and models remain subject to their respective licenses and terms. Previously distributed versions retain their original license grants.
